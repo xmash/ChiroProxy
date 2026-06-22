@@ -1,0 +1,41 @@
+
+{
+  "placeholderImages": [
+    {
+      "id": "hero-dashboard",
+      "description": "A clean, modern medical SaaS dashboard previewing website analytics and AI tools.",
+      "imageUrl": "https://picsum.photos/seed/chiro1/1200/800",
+      "imageHint": "medical dashboard"
+    },
+    {
+      "id": "clinic-template-1",
+      "description": "Modern family chiropractic clinic website template.",
+      "imageUrl": "https://picsum.photos/seed/chiro2/600/400",
+      "imageHint": "chiropractic clinic"
+    },
+    {
+      "id": "clinic-template-2",
+      "description": "Sports rehab and performance chiropractic template.",
+      "imageUrl": "https://picsum.photos/seed/chiro3/600/400",
+      "imageHint": "sports clinic"
+    },
+    {
+      "id": "clinic-template-3",
+      "description": "Luxury wellness and holistic chiropractic template.",
+      "imageUrl": "https://picsum.photos/seed/chiro4/600/400",
+      "imageHint": "wellness spa"
+    },
+    {
+      "id": "ai-feature",
+      "description": "AI assistant helping a chiropractor with patient notes.",
+      "imageUrl": "https://picsum.photos/seed/chiro5/800/600",
+      "imageHint": "ai healthcare"
+    },
+    {
+      "id": "hipaa-security",
+      "description": "Secure digital vault representing HIPAA-conscious data storage.",
+      "imageUrl": "https://picsum.photos/seed/chiro6/800/600",
+      "imageHint": "data security"
+    }
+  ]
+}
